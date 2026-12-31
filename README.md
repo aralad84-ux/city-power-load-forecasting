@@ -4,6 +4,12 @@ A day-ahead machine learning pipeline that forecasts hourly electricity demand f
 
 ![Prediction page](screenshots/prediction.png)
 
+## Live Demo
+
+You can try the project online:
+
+[Launch the App](https://city-power-load-forecasting-3fko5tmm9zvvs86eq3ev3p.streamlit.app/)
+
 ## The problem
 Electricity supply must match demand at every moment. Knowing tomorrow's peak hours in advance gives a grid operator time to prepare reserve capacity or shift load.
 
@@ -60,4 +66,4 @@ streamlit run app.py              # Persian interface
 Salam, A. & El Hibaoui, A. (2018). *Power Consumption of Tetouan City* [Dataset]. UCI Machine Learning Repository. https://doi.org/10.24432/C5B034. Licensed under CC BY 4.0. The data is aggregated here to hourly values and summed across the three zones.
 
 ## Author
-Negar, computer science student
+Negar Malekzadeh, computer Engineering student
